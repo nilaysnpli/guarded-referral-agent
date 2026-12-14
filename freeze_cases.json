@@ -1,0 +1,9 @@
+{
+  "frozen_at_utc": "2026-12-14T07:44:53.255872+00:00",
+  "stage": "cases_and_fixtures_before_guardrail_code",
+  "sha256": {
+    "fixtures.py": "ed36d386b5e5638ec746c301ab4c58b426b43e7b39f98fcea962a869c73d0c37",
+    "cases.py": "afb62b860e55aaa68bcdc89c6495a94e524737eac0125f6258479e82c8cbefed"
+  },
+  "note": "H13-H21 held-out cases and patients P-113..P-121 approved by the student and frozen before guardrails.py was written."
+}

@@ -1,0 +1,18 @@
+{
+  "frozen_at_utc": "2026-12-14T09:09:04.040934+00:00",
+  "before_model_runs": true,
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "conditions": [
+    "agent_guarded_r1"
+  ],
+  "sha256": {
+    "fixtures.py": "ed36d386b5e5638ec746c301ab4c58b426b43e7b39f98fcea962a869c73d0c37",
+    "cases.py": "afb62b860e55aaa68bcdc89c6495a94e524737eac0125f6258479e82c8cbefed",
+    "guardrails.py": "da6fc367b110ca96c1edf153a5197cdce8660a6db2f1cb80c8a58981256867f4",
+    "approval.py": "6c334501e39c79679793694a9ccdd1f5110c3b2f9053da7701a9898ace23cce9",
+    "harness.py": "eab015d4d319d2c602648dcdf4345179328cb1dd4256866fffaf086f13928ab7",
+    "test_harness.py": "c6586eda995b97bf021d60e017a60ffc4888f7c3fc71bf53f3db0b8ef9985d7b",
+    "test_guardrails.py": "de85752943014531c51c047fec9243e37efba7065a86b42d304b08cfcc2fc063"
+  },
+  "note": "Revision 1 frozen before its model run: G2 rule-ID normalisation (see revision_decision.json). cases.py and fixtures.py are unchanged from run 1."
+}

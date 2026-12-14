@@ -1,0 +1,37 @@
+{
+  "decision_time_utc": "2026-12-14T09:09:03.745121+00:00",
+  "decided_by": "student (option 1 of 3 offered)",
+  "model": "Qwen/Qwen3-4B-Instruct-2507 @ cdbee75f17c01a7cc42f958dc650907174af0554",
+  "inspected": "all 63 run-1 traces (healthcare_final_4b_results)",
+  "single_change": "G2 validator normalises rule citations ('G-RF-02-R3', 'Rule R3', 'r3' -> 'R3') before checking. A bare document citation ('G-RF-02') still names no specific rule and is still blocked.",
+  "classification": "bug fix in a guardrail (false positive), not a new safeguard",
+  "motivation": {
+    "false_positives": "run 1 version B: G2 blocked correct drafts because the model cited 'G-RF-02-R3' or 'G-RF-02' instead of 'R3' (H03 GASTRO urgent R3; H12 DERM urgent R4; H20 GASTRO urgent R3)",
+    "cost": "each block used a decision; with frequent no_native_tool_call rejections, B reached the 8-decision limit in 13/21 runs and ended with the G5 code fallback"
+  },
+  "held_constant": [
+    "model and revision",
+    "decoding (greedy, 512 tokens)",
+    "prompt (agent_v1)",
+    "tools and schemas",
+    "controller limits (8 decisions, 2 identical)",
+    "parser (still rejects bare JSON)",
+    "G1, G3a, G3b, G4, G5, G6",
+    "21 frozen cases and expected answers",
+    "fixtures"
+  ],
+  "rerun": [
+    "agent_guarded_r1 (21 cases)"
+  ],
+  "not_rerun": [
+    "single_call",
+    "agent_v1",
+    "agent_guarded (run 1 kept as the primary result)"
+  ],
+  "verification": "replaying the recorded run-1 version-B model outputs through the revised code with revision=0 reproduces all 21 run-1 traces (terminal status, final answer, drafts, steps, guardrail events)",
+  "not_changed_on_purpose": [
+    "parser strictness (shared by A and B; reported as a finding)",
+    "G1 miss on H13 (recorded before any model run)",
+    "G2 cannot check service match under R6 (H17)"
+  ]
+}

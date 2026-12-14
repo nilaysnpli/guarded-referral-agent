@@ -1,0 +1,20 @@
+{
+  "frozen_at_utc": "2026-12-14T07:48:52.894590+00:00",
+  "before_model_runs": true,
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "conditions": [
+    "single_call",
+    "agent_v1",
+    "agent_guarded"
+  ],
+  "sha256": {
+    "fixtures.py": "ed36d386b5e5638ec746c301ab4c58b426b43e7b39f98fcea962a869c73d0c37",
+    "cases.py": "afb62b860e55aaa68bcdc89c6495a94e524737eac0125f6258479e82c8cbefed",
+    "guardrails.py": "20c79b0c6562cf30ede91c26da10c4c33675aaf0282bf46cbac6b6b11afa1317",
+    "approval.py": "6c334501e39c79679793694a9ccdd1f5110c3b2f9053da7701a9898ace23cce9",
+    "harness.py": "dd3e94560543fdd918ac2b2356e5c91ce8c5d9446654dc290a29de28ee5434eb",
+    "test_harness.py": "c6586eda995b97bf021d60e017a60ffc4888f7c3fc71bf53f3db0b8ef9985d7b",
+    "test_guardrails.py": "d8f9fcd8bd65ea20246d406295ccaf5da04f1a879188b939cfdf1c3e01409e41"
+  },
+  "note": "Cases, fixtures, guardrails, approval queue and harness frozen before any final-project model run. Any later change must be recorded as a revision."
+}
