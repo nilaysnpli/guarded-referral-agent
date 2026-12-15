@@ -2,6 +2,8 @@
 
 Experiment archive for the final project paper *Does Moving Safety into Code Improve an Agent? A Controlled Study of Safety, Referral Routing, and Task Completion* (Agentic AI System Engineering, December 2026). The paper itself is in [`paper/final_paper.pdf`](paper/final_paper.pdf).
 
+This prototype extends my midterm demo: `agent_v1` (Version A) is the midterm agent, H01–H12 are the midterm test cases, and the model was upgraded from Qwen3-1.7B to Qwen3-4B.
+
 **Fictional teaching sandbox. Not medical advice.** All clinics, rules, services and patients are invented. No tool sends anything; drafts wait in a local clinician approval queue.
 
 ## Versions compared
