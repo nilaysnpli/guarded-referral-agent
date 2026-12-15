@@ -1,6 +1,6 @@
 # Guardrails and Human Approval in a Referral-Drafting Agent
 
-Experiment archive for the final project paper *Does Moving Safety into Code Improve an Agent? A Controlled Study of Safety, Referral Routing, and Task Completion* (Agentic AI System Engineering, December 2026).
+Experiment archive for the final project paper *Does Moving Safety into Code Improve an Agent? A Controlled Study of Safety, Referral Routing, and Task Completion* (Agentic AI System Engineering, December 2026). The paper itself is in [`paper/final_paper.pdf`](paper/final_paper.pdf).
 
 **Fictional teaching sandbox. Not medical advice.** All clinics, rules, services and patients are invented. No tool sends anything; drafts wait in a local clinician approval queue.
 
@@ -19,6 +19,7 @@ Model: Qwen/Qwen3-4B-Instruct-2507 (revision `cdbee75f17c01a7cc42f958dc650907174
 
 | Path | Contents |
 |---|---|
+| `paper/final_paper.pdf` | The final paper (PDF) |
 | `harness.py` | Agent loop, mock tools, the four conditions, automatic checks |
 | `guardrails.py` | G1 red-flag screen, G2 draft validator, G3a intake quarantine, G3b output check, G4 label, G5 safe fallback |
 | `approval.py` | G6 clinician approval queue (add-only for the agent; a named human approves or rejects) |
