@@ -45,7 +45,7 @@ def fig_grades(grades):
                 b.append(text(x + w + 6, y + 19.5, c_n, 16, INK, "start", "bold"))
             x += w + gap
     b.append(f'<line x1="{left}" y1="{top - 8}" x2="{left}" y2="{base}" stroke="{AXIS}" stroke-width="1"/>')
-    return svg(W, H + 14, b)
+    return svg(W, H + 4, b)
 
 
 # ----------------------------------------------------------------------------- figure 3
