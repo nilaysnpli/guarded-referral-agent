@@ -36,7 +36,7 @@ Model: Qwen/Qwen3-4B-Instruct-2507 (revision `cdbee75f17c01a7cc42f958dc650907174
 | `analysis/summary.md` | Summary tables |
 | `freeze_cases.json`, `freeze_record.json`, `freeze_record_r1.json` | SHA-256 hashes recorded before each model run |
 | `revision_decision.json` | The single B-to-B2 revision and its rationale |
-| `analyze.py`, `make_figures.py`, `figures/` | Analysis and figure scripts and the paper figures |
+| `analyze.py`, `make_figures.py`, `make_paper_figures.py`, `figures/` | Analysis and figure scripts and the paper figures (`*_paper` files: larger text for the page width) |
 
 ## Reproduce
 
